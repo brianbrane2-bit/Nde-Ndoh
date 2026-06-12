@@ -1,0 +1,116 @@
+/* recipe.css - Styling for Grandma's Lemon Meringue Pie */
+
+/* GENERAL BODY STYLES */
+body {
+    background-color: white;
+    color: #404040;
+    font-family: Georgia, Garamond, serif;
+    font-size: 11pt;
+    margin: 20px;
+}
+
+/* CONTENT WRAPPER */
+.content-wrapper {
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+/* HEADINGS STYLES */
+h1, h2, h3 {
+    color: #A4A400;
+    background-color: #F0F0F0;
+    font-family: 'Lucida Sans Unicode', Helvetica, Arial, sans-serif;
+    text-decoration: underline;
+    letter-spacing: 0.25em;  /* Extra Feature: Wide Headings */
+    display: inline-block;    /* Extra Feature: Tight Heading Background */
+    padding-right: 0.5em;     /* Better visual spacing */
+}
+
+h1 {
+    font-size: 22pt;
+    font-weight: bold;
+    text-align: center;
+    display: block;           /* Override inline-block for h1 to be full width but background only behind text? Actually block would stretch, but we want tight background. Use inline-block on h1, but center with text-align on parent */
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    width: fit-content;
+}
+
+h2, h3 {
+    font-size: 18pt;
+    font-weight: normal;
+    text-align: left;
+}
+
+/* LINKS */
+a {
+    color: #A4A400;
+}
+
+/* ABBREVIATIONS (tooltip) */
+abbr[title] {
+    text-decoration: underline;
+    cursor: help;
+}
+
+/* LISTS WITH CUSTOM BULLET (Extra Feature: Pie Bullet) */
+ul, .user-comment ul {
+    list-style-image: url('http://www.rose-hulman.edu/class/css/csse290-WebProgramming/images/pie_bullet.png');
+}
+
+/* USER COMMENTS */
+.user-comment {
+    background-color: #FFFFA8;
+    font-style: italic;
+    margin-left: 30px;
+    margin-right: 30px;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* DEL and INS for the "cake" replacement */
+del {
+    text-decoration: line-through;
+}
+ins {
+    text-decoration: none;
+}
+
+/* PRE-FORMATTED COPYRIGHT */
+.copyright {
+    font-family: monospace;
+    margin-top: 30px;
+    border-top: 1px solid #A4A400;
+    padding-top: 15px;
+    text-align: right;  /* Helps last character alignment */
+    white-space: pre;
+    font-size: 10pt;
+}
+
+/* PIE PHOTO */
+.pie-photo {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* VALIDATOR IMAGES */
+.validators {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.validators img {
+    border: 0;
+    margin: 0 5px;
+}
+
+/* STRONG EMPHASIS FOR RECIPE STEPS */
+strong {
+    font-weight: bold;
+    color: #A4A400;  /* Matches heading color for emphasis */
+}
